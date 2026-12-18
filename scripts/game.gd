@@ -3,6 +3,8 @@ extends Node
 
 signal changed
 signal message(text: String)
+## 새 날이 시작될 때 (새 게임, 하루 마치기, 불러오기). 3D 월드의 채집 지점이 다시 자람.
+signal day_started(day: int)
 
 const SAVE_VERSION := 1
 const SAVE_PATH := "user://save.json"
@@ -46,6 +48,7 @@ func new_game(seed_value: int = 0) -> void:
 	else:
 		rng.randomize()
 	_start_day()
+	day_started.emit(day)
 	changed.emit()
 
 
@@ -349,6 +352,7 @@ func end_day() -> void:
 	tests = still
 	_start_day()
 	save_game()
+	day_started.emit(day)
 	changed.emit()
 
 
