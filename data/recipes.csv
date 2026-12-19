@@ -1,0 +1,7 @@
+id,result_id,result_name,input_id,input_g,process,base_yield,difficulty,stamina
+rcp_camellia_oil,ing_camellia_oil,동백유,mat_camellia_seed,100,압착,0.40,1,6
+rcp_honey_extract,ing_honey_extract,꿀 추출물,mat_honeycomb,100,압착,0.35,3,6
+rcp_beeswax,ing_beeswax,밀랍,mat_honeycomb,100,정제,0.30,2,6
+rcp_aloe_gel,ing_aloe_gel,알로에 젤,mat_aloe,100,정제,0.50,1,6
+rcp_chamomile_water,ing_chamomile_water,카모마일 우린 물,mat_chamomile,100,건조·분쇄,0.80,1,5
+rcp_clay_powder,ing_clay_powder,정제 점토,mat_clay,100,건조·분쇄,0.70,2,5

@@ -1,0 +1,4 @@
+id,name,base_price,container_cost,units_per_batch,needs_test,ingredients,stamina
+prd_lipbalm,립밤,35,4,5,false,ing_camellia_oil:30;ing_beeswax:10,8
+prd_toner,토너,70,8,4,true,ing_chamomile_water:60;ing_honey_extract:10;mat_spring_water:100,8
+prd_cream,보습 크림,140,12,4,true,ing_camellia_oil:30;ing_beeswax:10;ing_aloe_gel:40;ing_chamomile_water:40,10

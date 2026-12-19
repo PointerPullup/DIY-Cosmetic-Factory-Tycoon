@@ -1,0 +1,9 @@
+id,name,method,region,sell_price_per_100g,stamina
+mat_lavender,라벤더,채집,공방 뒷숲,4,8
+mat_chamomile,카모마일,채집,공방 뒷숲,4,8
+mat_camellia_seed,동백 씨앗,채집,공방 뒷숲,8,10
+mat_honeycomb,벌집,채집,공방 뒷숲,12,12
+mat_clay,점토,채굴,공방 뒷숲,3,10
+mat_aloe,알로에,채집,공방 뒷숲,5,8
+mat_sunflower_seed,해바라기 씨앗,채집,공방 뒷숲,6,8
+mat_spring_water,샘물,채집,공방 뒷숲,1,4

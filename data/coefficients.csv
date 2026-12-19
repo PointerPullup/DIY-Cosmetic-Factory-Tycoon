@@ -1,0 +1,24 @@
+key,value,note
+skill_base,0.6,f_S = base + slope * (level / max_level)
+skill_slope,0.4,
+skill_max_level,50,
+yield_cap,0.95,수율 상한
+equip_1,0.70,장비 계수 f_E 1단계
+equip_2,0.85,
+equip_3,1.00,
+equip_4,1.15,
+equip_5,1.30,
+grade_1,0.80,재료 계수 f_Q 일반
+grade_2,0.90,양호
+grade_3,1.00,우수
+grade_4,1.10,최상
+grade_5,1.20,전설
+test_days_1,2,품질 시험 기간(일) 일반
+test_days_2,3,양호
+test_days_3,4,우수
+test_days_4,6,최상
+test_days_5,8,전설
+test_cost_mult,5,품질 시험 비용 = 기준 판매가 x 이 값
+test_slots,2,동시에 맡길 수 있는 시험 수
+daily_stamina,100,하루 체력
+flea_market_daily_units,12,벼룩시장 하루 최대 판매 개수
